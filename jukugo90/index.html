@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>熟語90 動きのイメージ</title>
+<meta name="claude:search" content="英検準1級の熟語90個を、1つずつ線画のGIFアニメで動きのイメージとして見られる単語カード。横スワイプや前へ・次へボタンで切り替え、一覧から好きな熟語に飛べる。意味を隠してクイズのように使うこともできる。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0f3b2c,#0a2219);--card:light-dark(#fff,#fbfaf6);--ink:#1f2124;--on:#f3f6f1;--mute:light-dark(#b9cfc4,#93ab9f);--red:#e3452f;--soft:light-dark(#eaf2ec,#dfe8e1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--on);font:16px/1.55 "M PLUS Rounded 1c",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<style>
+header{display:flex;align-items:center;gap:10px;padding:14px 16px 6px;max-width:560px;margin:auto}
+h1{font-size:16px;line-height:1.2;margin:0;font-weight:800;flex:1}
+h1 small{display:block;font-size:13px;font-weight:500;color:var(--mute)}
+.pill{border:0;border-radius:999px;min-height:44px;padding:0 16px;background:rgba(255,255,255,.12);color:var(--on);font-weight:700;font-size:15px}
+.pill[aria-pressed=true]{background:var(--red)}
+.pill:focus-visible,.nav button:focus-visible,.grid button:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+</style>
+<header><h1>熟語90 動きのイメージ<small>準1級 熟語A</small></h1>
+<button class="pill" id="hide" aria-pressed="false">意味を隠す</button>
+<button class="pill" id="open">一覧</button></header>
+<style>
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;max-width:560px;margin:auto}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;scroll-snap-align:center;padding:8px 16px 0}
+.in{background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden}
+.in img{display:block;width:100%;aspect-ratio:1;background:#fff}
+.tx{padding:4px 20px 20px;border-top:2px solid var(--soft)}
+.no{font-size:13px;color:#7b827d;margin-top:10px}
+.en{font-size:clamp(30px,8.5vw,42px);line-height:1.1;font-weight:800;margin:2px 0 10px;letter-spacing:-.01em}
+.ja{font-size:17px;font-weight:700;margin:0 0 8px}
+.im{font-size:16px;color:var(--red);font-weight:700;margin:0;display:flex;gap:8px}
+.im::before{content:"";flex:none;width:18px;height:3px;background:var(--red);margin-top:.75em;border-radius:2px}
+body.q .ja,body.q .im{filter:blur(9px);user-select:none}
+body.q .card.show .ja,body.q .card.show .im{filter:none}
+.tap{display:none;font-size:13px;color:#7b827d;margin:0 0 6px}
+body.q .tap{display:block}body.q .card.show .tap{visibility:hidden}
+</style>
+<main class="track" id="track"></main>
+<style>
+.nav{display:flex;align-items:center;gap:12px;max-width:560px;margin:auto;padding:14px 16px 28px}
+.nav button{border:0;border-radius:16px;min-height:56px;flex:1;font-size:17px;font-weight:800;background:var(--on);color:var(--bg)}
+.nav button:disabled{opacity:.35}
+.pos{font-weight:800;font-size:18px;min-width:76px;text-align:center}
+.bar{height:4px;background:rgba(255,255,255,.15);max-width:528px;margin:12px auto 0;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red);width:0;transition:width .2s}
+</style>
+<div class="bar"><i id="bar"></i></div>
+<div class="nav"><button id="prev">← 前へ</button><span class="pos" id="pos">1 / 90</span><button id="next">次へ →</button></div>
+<style>
+dialog{border:0;padding:0;width:min(560px,100vw);max-height:86vh;margin:auto auto 0;border-radius:22px 22px 0 0;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dh{display:flex;align-items:center;padding:14px 16px;position:sticky;top:0;background:var(--card);border-bottom:2px solid var(--soft)}
+.dh b{flex:1;font-size:17px}
+.dh button{border:0;background:var(--soft);border-radius:12px;min-height:44px;padding:0 16px;font-weight:700;color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:12px 16px 0}
+.chips button{border:2px solid var(--soft);background:none;border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:12px 16px 24px}
+.grid button{border:0;background:var(--soft);border-radius:12px;min-height:48px;text-align:left;padding:6px 10px;font-weight:700;font-size:15px;color:var(--ink);line-height:1.25}
+.grid button span{display:block;font-size:12px;color:#7b827d;font-weight:500}
+.grid button.cur{background:var(--red);color:#fff}.grid button.cur span{color:#ffe3de}
+</style>
+<dialog id="dlg"><div class="dh"><b>熟語一覧</b><button id="close">閉じる</button></div>
+<div class="chips" id="chips"></div><div class="grid" id="grid"></div></dialog>
+<script>
+{
+const D=[{"n": 1, "en": "abstain from", "ja": "<投票など>を棄権する、〜を控える", "im": "手を引いて、そこから離れる"}, {"n": 2, "en": "add up", "ja": "積もって大きくなる、合計〜になる", "im": "少しずつ上に積み上がる"}, {"n": 3, "en": "adhere to", "ja": "〜を忠実に守る", "im": "ピタッと貼りつく"}, {"n": 4, "en": "back down", "ja": "降参する、撤回する、手を引く", "im": "後ずさりして引き下がる"}, {"n": 5, "en": "bank on", "ja": "〜を当てにする、頼りにする", "im": "預けるように体重をのせる"}, {"n": 6, "en": "break out", "ja": "勃発する", "im": "殻を破って外へ飛び出す"}, {"n": 7, "en": "break up", "ja": "終わりになる、解散する", "im": "バラバラに砕け散る"}, {"n": 8, "en": "bring down", "ja": "〜を失脚させる、<政権>を倒す", "im": "高い所から引きずり下ろす"}, {"n": 9, "en": "bring out", "ja": "〜を取り出す、持ち出す", "im": "中から外へ持ち出す"}, {"n": 10, "en": "call for", "ja": "〜を必要とする、求める", "im": "〜を求めて声を上げる"}, {"n": 11, "en": "catch on", "ja": "(歌・服装が)流行る、人気を得る", "im": "人の心に引っかかって広がる"}, {"n": 12, "en": "catch on to", "ja": "<仕事・言葉>を理解する、把握する", "im": "飛んできた意味をつかむ"}, {"n": 13, "en": "catch on with", "ja": "<考え・服装が>(人に)受け入れられる", "im": "人の輪に引っかかる"}, {"n": 14, "en": "catch up on", "ja": "<遅れ>を取り戻す、追いつく", "im": "追いかけて並ぶ"}, {"n": 15, "en": "chip in", "ja": "お金を出し合う", "im": "かけらを1つずつ中へ投げ入れる"}, {"n": 16, "en": "come down with", "ja": "<風邪など>にかかる", "im": "病気と一緒に倒れ込む"}, {"n": 17, "en": "count on", "ja": "〜を頼りにする、期待する", "im": "相手に体重を預ける"}, {"n": 18, "en": "die down", "ja": "(火・風・興奮が)静まる", "im": "炎がしぼむように小さくなる"}, {"n": 19, "en": "drag on", "ja": "だらだらと長引く", "im": "足を引きずったまま続く"}, {"n": 20, "en": "draw on", "ja": "<経験・技術>に頼る、〜を利用する", "im": "井戸から汲み上げる"}, {"n": 21, "en": "drop off", "ja": "(車から)<人>を降ろす、うとうと眠る", "im": "ポトッと離れる"}, {"n": 22, "en": "drop out", "ja": "退学する、脱落する", "im": "列から外へこぼれ落ちる"}, {"n": 23, "en": "eat up", "ja": "<金・時間など>を使い果たす", "im": "最後まで食べ尽くす"}, {"n": 24, "en": "fall back on", "ja": "(最後の手段として)〜に頼る", "im": "後ろに倒れて支えに寄りかかる"}, {"n": 25, "en": "fall for", "ja": "<うまい話>を信じ込む、<人>にほれ込む", "im": "〜に向かって落ちていく"}, {"n": 26, "en": "fall on", "ja": "(仕事・責任が)〜に降りかかる", "im": "頭の上に落ちてくる"}, {"n": 27, "en": "fall through", "ja": "(計画・企てが)失敗に終わる", "im": "網の目をすり抜けて落ちる"}, {"n": 28, "en": "fill A in on B", "ja": "Bについての情報をAに教える", "im": "Aの頭に情報を注ぎ込む"}, {"n": 29, "en": "get away with", "ja": "<よくないこと>を(罰せられずに)うまくやる", "im": "〜を抱えたまま逃げ切る"}, {"n": 30, "en": "get down to", "ja": "〜に真剣に取り組む", "im": "腰を落として取りかかる"}, {"n": 31, "en": "give in", "ja": "降参する", "im": "白旗を上げて身をゆだねる"}, {"n": 32, "en": "give off", "ja": "<煙など>を発する", "im": "外へ放ち出す"}, {"n": 33, "en": "go along", "ja": "(〜に)同意する、即興で進めていく", "im": "流れに沿って進む"}, {"n": 34, "en": "go for", "ja": "〜を得ようと努力する、〜が欲しい", "im": "〜に向かって突き進む"}, {"n": 35, "en": "go under", "ja": "倒産する、失敗する", "im": "水面下に沈む"}, {"n": 36, "en": "grow into", "ja": "成長して〜になる、<仕事>に慣れる", "im": "育って枠にぴったり収まる"}, {"n": 37, "en": "hold off", "ja": "〜を延期する、寄せつけない", "im": "離れた所で押しとどめる"}, {"n": 38, "en": "hold out", "ja": "(圧力に)持ちこたえる、耐える", "im": "押されても踏ん張り続ける"}, {"n": 39, "en": "hold up", "ja": "〜を襲って強奪する、持ちこたえる", "im": "上で支え続ける"}, {"n": 40, "en": "iron out", "ja": "<問題>を解決する", "im": "アイロンでしわを伸ばす"}, {"n": 41, "en": "jot down", "ja": "〜を書き留める", "im": "サッと紙に書き下ろす"}, {"n": 42, "en": "jump at", "ja": "〜に飛びかかる、<好機など>に飛びつく", "im": "的に向かってジャンプ"}, {"n": 43, "en": "let up", "ja": "(雨・雪などが)やむ、手加減する", "im": "勢いがゆるんで晴れ間が出る"}, {"n": 44, "en": "live up to", "ja": "<期待>に添う、<評判>に恥じない行動をする", "im": "期待の高さまで届く"}, {"n": 45, "en": "make do", "ja": "間に合わせる、なんとかする", "im": "手元にある物で済ませる"}, {"n": 46, "en": "make out", "ja": "〜を作成する、うまくやっていく、理解する", "im": "ぼんやりした形がくっきり浮かぶ"}, {"n": 47, "en": "make up", "ja": "仲直りする、構成する、作り上げる", "im": "離れた2人が近づいてつながる"}, {"n": 48, "en": "make up for", "ja": "<不足など>を埋め合わせる", "im": "欠けた穴を埋める"}, {"n": 49, "en": "measure up to", "ja": "<期待・基準・希望>にかなう", "im": "基準の線まで届く"}, {"n": 50, "en": "miss out", "ja": "取り逃がす、(機会に)ありつけない", "im": "手を伸ばすも、つかみ損ねる"}, {"n": 51, "en": "pass on", "ja": "(人に)〜を伝える、渡す", "im": "次の人へバトンを渡す"}, {"n": 52, "en": "pass out", "ja": "気絶する、〜を配布する", "im": "意識が外へ抜けて倒れる"}, {"n": 53, "en": "phase out", "ja": "〜を段階的に廃止[停止]する", "im": "一段ずつ消していく"}, {"n": 54, "en": "play up", "ja": "〜を強調する", "im": "持ち上げて目立たせる"}, {"n": 55, "en": "pull over", "ja": "(車が)道のわきに寄る", "im": "ハンドルを切って端へ寄せる"}, {"n": 56, "en": "pull through", "ja": "危機[病気]を乗り切る、意識を回復する", "im": "トンネルを抜けて外へ出る"}, {"n": 57, "en": "put A through to B", "ja": "(電話で)AをBにつなぐ", "im": "回線を通してBへ届ける"}, {"n": 58, "en": "put down", "ja": "着陸する、頭金として払う、〜を下に置く", "im": "下にトンと置く"}, {"n": 59, "en": "put out", "ja": "<火・明かり>を消す", "im": "火を外へ追い出す"}, {"n": 60, "en": "refrain from", "ja": "〜を控える、我慢する", "im": "伸ばした手を引っ込める"}, {"n": 61, "en": "rule out", "ja": "〜を除外する、<可能性>を排除する", "im": "線を引いて外へはじく"}, {"n": 62, "en": "run through", "ja": "〜にざっと目を通す、行き渡る", "im": "端から端まで駆け抜ける"}, {"n": 63, "en": "see through", "ja": "〜を透かして見る、<偽り>を見抜く", "im": "向こう側まで透かして見る"}, {"n": 64, "en": "set off", "ja": "出発する、<警報など>を鳴らす", "im": "スタート地点から飛び出す"}, {"n": 65, "en": "shake up", "ja": "<組織>を刷新する、<人>を奮起させる", "im": "揺さぶって中身を入れ替える"}, {"n": 66, "en": "show up", "ja": "姿を現す、顔を出す、目立つ", "im": "ひょっこり浮かび上がる"}, {"n": 67, "en": "slip away", "ja": "こっそり立ち去る", "im": "するりと抜けて離れる"}, {"n": 68, "en": "step down", "ja": "辞任する、(階段・車から)降りる", "im": "段を一段降りる"}, {"n": 69, "en": "step up", "ja": "<量・度合>を高める、加速する", "im": "一段上がる"}, {"n": 70, "en": "stick around", "ja": "近くで待つ", "im": "周りにくっついて離れない"}, {"n": 71, "en": "stick up for", "ja": "〜を支持する、弁護する", "im": "〜のために立ちはだかる"}, {"n": 72, "en": "stick with", "ja": "<方針>を守り続ける、<人>にくっついている", "im": "〜とくっついたまま進む"}, {"n": 73, "en": "sum up", "ja": "〜を要約する", "im": "散らばったものを1つに束ねる"}, {"n": 74, "en": "take in", "ja": "<景色>を眺める、<栄養>を摂取する、取り込む", "im": "中に取り込む"}, {"n": 75, "en": "take off", "ja": "(飛行機が)離陸する、立ち去る、急にうまくいく", "im": "地面から離れて飛び立つ"}, {"n": 76, "en": "take on", "ja": "<仕事>を引き受ける、<性質・外観>を帯びる", "im": "荷物を自分に載せる"}, {"n": 77, "en": "take over", "ja": "〜を引き継ぐ、支配する", "im": "上から覆いかぶさって取る"}, {"n": 78, "en": "take up", "ja": "(習慣的に)〜を始める", "im": "拾い上げて手に取る"}, {"n": 79, "en": "talk A into B", "ja": "A(人)にBをするように説得する", "im": "言葉でAをBの中へ押し込む"}, {"n": 80, "en": "tear down", "ja": "〜を取り壊す", "im": "引き裂いて倒す"}, {"n": 81, "en": "touch on", "ja": "〜に軽く触れる、言及する", "im": "表面にちょんと触れる"}, {"n": 82, "en": "track down", "ja": "〜を突き止める、追い詰める", "im": "足跡をたどって追い詰める"}, {"n": 83, "en": "tune up", "ja": "<機械>を調整する", "im": "音を合わせて調子を上げる"}, {"n": 84, "en": "turn away", "ja": "<人>を入れさせない、顔をそむける", "im": "扉を閉めて遠ざける"}, {"n": 85, "en": "turn down", "ja": "<提案・候補者>を拒否する", "im": "つまみを下に回して絞る"}, {"n": 86, "en": "turn out", "ja": "〜であるとわかる、集まる", "im": "ひっくり返して正体が出てくる"}, {"n": 87, "en": "turn over", "ja": "〜をひっくり返す", "im": "くるっと裏返す"}, {"n": 88, "en": "wear off", "ja": "すり減る、次第に弱まる", "im": "こすれて少しずつ薄れる"}, {"n": 89, "en": "win over", "ja": "〜を味方につける", "im": "説き伏せてこちら側へ渡らせる"}, {"n": 90, "en": "wipe out", "ja": "(災害が)〜を全滅させる", "im": "きれいに拭き消す"}];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const track=$("track");
+track.innerHTML=D.map((d,i)=>`<section class="card" data-i="${i}"><div class="in"><img src="gifs/${pad(d.n)}.gif" alt="${esc(d.en)}の動きのイメージ" width="300" height="300" ${i<3?"":'loading="lazy"'}><div class="tx"><div class="no">No.${d.n}</div><div class="en">${esc(d.en)}</div><p class="tap">タップで意味を表示</p><p class="ja">${esc(d.ja)}</p><p class="im">${esc(d.im)}</p></div></div></section>`).join("");
+const cards=[...track.children];
+let cur=0;
+const go=(i,smooth=true)=>{i=Math.max(0,Math.min(D.length-1,i));track.scrollTo({left:cards[i].offsetLeft-track.offsetLeft,behavior:smooth?"smooth":"auto"})};
+const upd=i=>{cur=i;$("pos").textContent=`${i+1} / ${D.length}`;$("prev").disabled=i==0;$("next").disabled=i==D.length-1;$("bar").style.width=((i+1)/D.length*100)+"%";try{localStorage.setItem("jk90",i)}catch(e){}};
+let tm;track.addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur){cards[cur].classList.remove("show");upd(i)}},60)});
+$("prev").onclick=()=>go(cur-1);$("next").onclick=()=>go(cur+1);
+addEventListener("keydown",e=>{if($("dlg").open)return;if(e.key=="ArrowLeft")go(cur-1);if(e.key=="ArrowRight")go(cur+1)});
+track.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)c.classList.toggle("show")});
+$("hide").onclick=()=>{const on=document.body.classList.toggle("q");$("hide").setAttribute("aria-pressed",on);cards.forEach(c=>c.classList.remove("show"))};
+const G=[["すべて",null],["up","up"],["out","out"],["off","off"],["down","down"],["on","on"],["その他","x"]];
+let gf=null;
+const part=d=>{const w=d.en.split(" ");for(const p of ["up","out","off","down","on"])if(w.includes(p))return p;return "x"};
+const drawGrid=()=>{$("chips").innerHTML=G.map(([l,v])=>`<button data-v="${v}" aria-pressed="${gf===v}">${l}</button>`).join("");
+$("grid").innerHTML=D.map((d,i)=>(gf&&part(d)!==gf)?"":`<button data-i="${i}" class="${i==cur?"cur":""}">${esc(d.en)}<span>No.${d.n}</span></button>`).join("")};
+$("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;gf=b.dataset.v=="null"?null:b.dataset.v;drawGrid()};
+$("grid").onclick=e=>{const b=e.target.closest("button");if(!b)return;$("dlg").close();go(+b.dataset.i,false)};
+$("open").onclick=()=>{drawGrid();$("dlg").showModal();const c=$("grid").querySelector(".cur");c&&c.scrollIntoView({block:"center"})};
+$("close").onclick=()=>$("dlg").close();
+$("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))$("dlg").close()});
+let s=0;try{s=+localStorage.getItem("jk90")||0}catch(e){}
+upd(s);requestAnimationFrame(()=>go(s,false));
+addEventListener("resize",()=>go(cur,false));
+addEventListener("claude:export",e=>e.detail.setRows("#track",D.map(d=>({"No.":d.n,"熟語":d.en,"意味":d.ja,"イメージ":d.im}))));
+}
+</script>
+</body></html>
