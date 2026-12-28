@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本史ノート</title>
+<meta name="claude:search" content="高校日本史の中世（鎌倉文化から応仁の乱まで7単元）の用語を覚える一問一答の学習アプリ。めくるカード、記述テスト、模擬テスト、単語一覧、学習記録があり、間隔をあけて復習を出す。金屏風と遣明船の絵が目印。単語帳、フラッシュカード、暗記アプリ。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12151c);--ink:light-dark(#17191f,#f1efe8);--sub:light-dark(#5a5d66,#aeb0b8);--line:light-dark(#d9dade,#343945);--soft:light-dark(#f3f3f1,#1d212b);--blue:light-dark(#1b468c,#8fb4f2);--onblue:light-dark(#fff,#0d1a30);--gold:light-dark(#e8b935,#b98a17);--red:light-dark(#b52a1c,#ff9484);--head:'Kaisei Tokumin','Hiragino Mincho ProN','Yu Mincho',serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.25;margin:0}h1{font-size:32px}h2{font-size:22px}p{margin:0}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:48px;padding:8px 20px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);font-weight:700;cursor:pointer}
+button.main{background:var(--blue);border-color:var(--blue);color:var(--onblue)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+select,input:not([type=checkbox]),textarea{width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg)}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--blue);margin:0}
+.w{max-width:860px;margin:auto;padding-inline:18px}.sub{color:var(--sub);font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.chk{display:flex;gap:8px;align-items:center;min-height:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav a{display:grid;place-items:center;min-height:52px;font-size:14px;font-weight:700;color:var(--sub);text-decoration:none;border-bottom:4px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--gold)}
+main{padding-block:26px 56px}
+</style>
+<nav aria-label="メニュー"><div class="w" style="padding-inline:4px"><a href="#home">ホーム</a><a href="#study">カード</a><a href="#test">テスト</a><a href="#words">単語</a><a href="#record">記録</a></div></nav>
+<style>
+#hero{background:#e8b935;color:#17191f;overflow:hidden}
+#hero svg{display:block;width:100%;height:clamp(190px,34vw,300px)}
+#hero .w{padding-block:24px 4px}#hero h1{font-size:clamp(34px,7vw,50px)}#hero p{margin:6px 0 14px;font-weight:500}
+#hero button{background:#1b468c;border-color:#1b468c;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:30px}.stats b{display:block;font:800 32px/1.2 var(--head)}
+.units{list-style:none;margin:10px 0 0;padding:0}.units button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 2px;font-weight:400}
+.units strong{font:700 19px/1.35 var(--head)}.bar{grid-column:1/-1;height:6px;background:var(--soft);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0 10px}.form label{font-weight:700;font-size:14px;display:grid;gap:6px}.form select{font-weight:400;font-size:16px}
+.card{border:1.5px solid var(--line);border-top:12px solid var(--gold);border-radius:8px;padding:22px 20px;min-height:290px;display:flex;flex-direction:column;justify-content:center;gap:16px;margin:14px 0;touch-action:pan-y}
+.q{font-size:19px;font-weight:500}.a{font:800 34px/1.3 var(--head);overflow-wrap:anywhere}.ans{border-top:1px dashed var(--line);padding-top:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two button,.wide{min-height:58px;width:100%}
+.ok{color:var(--blue);font-weight:700}.ng{color:var(--red);font-weight:700}
+details{border-top:1px solid var(--line)}summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;min-height:54px;cursor:pointer;font-weight:700;font-size:17px;list-style:none}summary::-webkit-details-marker{display:none}summary span{font-size:13px;font-weight:500;color:var(--sub)}details>div{padding:0 0 16px}
+section{margin-top:34px}.res{border-top:1px solid var(--line);padding:12px 0}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;height:130px;align-items:end;margin-top:12px}.days div{display:grid;align-content:end;height:100%;text-align:center;font-size:13px;color:var(--sub)}.days i{background:var(--gold);border-radius:3px 3px 0 0;min-height:2px}
+</style>
+<header id="hero"><div class="w"><h1>日本史ノート</h1><p>鎌倉文化から応仁の乱まで、<span id="total"></span>問の一問一答</p><button id="go">今日の10問をはじめる</button></div>
+<svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMax slice" role="img" aria-label="金屏風に描かれた、海を渡る遣明船">
+<path d="M0 60h210a22 22 0 0 1 0 44H120a20 20 0 0 0 0 40H0zM800 30H610a22 22 0 0 0 0 44h80a20 20 0 0 1 0 40h110z" fill="#f6d877"/>
+<path d="M0 190q70-70 150-62 60 8 120 62z" fill="#4d7a4a"/><path d="M0 190q50-40 110-34 50 6 90 34z" fill="#335c38"/>
+<path d="M0 186h800v74H0z" fill="#24559f"/>
+<g><path d="M300 164h230q-10 44-46 50H346q-34-8-46-50z" fill="#6d3d20"/><path d="M300 164h230l-4 13H305z" fill="#93592f"/><path d="M322 142h62v22h-62zM470 136h46v28h-46z" fill="#b57a45"/><path d="M314 142l8-12h62l8 12zM462 136l8-12h46l10 12z" fill="#3d2a20"/><path d="M424 24h7v142h-7z" fill="#3d2a20"/><path d="M372 38h108q14 48 0 98H372q12-50 0-98z" fill="#fbf6e6"/><path d="M448 38h32q14 48 0 98h-32q12-50 0-98z" fill="#e6dcbd"/><path d="M374 68h110M376 100h108" stroke="#bfae80" stroke-width="2"/><path d="M431 24h42l-10 7 10 7h-42z" fill="#b52a1c"/></g>
+<g fill="none" stroke="#a9c8ee" stroke-width="3" stroke-linecap="round"><path d="M20 214q18-16 36 0t36 0 36 0M190 238q18-16 36 0t36 0 36 0M560 210q18-16 36 0t36 0 36 0M660 242q18-16 36 0t36 0 36 0M400 240q18-16 36 0t36 0"/></g>
+<path d="M0 186h800v5H0z" fill="#6b96d3"/><path d="M650 260q40-46 150-52v52z" fill="#335c38"/><path d="M722 226q10-50-6-92" stroke="#4a3020" stroke-width="10" fill="none"/><path d="M660 146q8-22 34-18 12-18 34-8 26-6 32 18 14 14-8 18h-80q-16-2-12-10zM690 188q10-16 30-10 30-10 42 10 4 12-12 12h-50q-14-2-10-12z" fill="#335c38"/>
+</svg></header>
+<main class="w" id="app" aria-live="polite"></main>
+<script>
+{
+const RAW=[
+['鎌倉文化','新仏教・文学・美術',`
+法然|ほうねん|『選択本願念仏集』を著し、浄土宗を開いた僧は誰か。
+専修念仏|せんじゅねんぶつ|ひたすら「南無阿弥陀仏」と唱えれば、だれでも極楽往生できるとする教えを何というか。
+親鸞|しんらん|『教行信証』を著し、のちに浄土真宗（一向宗）の開祖とされた僧は誰か。
+悪人正機|あくにんしょうき|煩悩の深い人こそが阿弥陀仏の救いの対象であるとする、浄土真宗の教えを何というか。|悪人正機説
+歎異抄|たんにしょう|弟子の唯円が、師である親鸞の教えを正しく伝えようとして著したとされる書物は何か。
+一遍|いっぺん|諸国を遊行して念仏を広め、時宗を開いた僧は誰か。|智真
+踊念仏|おどりねんぶつ|時宗の布教で行われた、鉦や太鼓に合わせて踊りながら念仏を唱えるものを何というか。|踊り念仏
+日蓮|にちれん|題目「南無妙法蓮華経」を唱えることで救われると説き、法華経を重んじた僧は誰か。
+立正安国論|りっしょうあんこくろん|日蓮が前執権の北条時頼に提出し、国難の到来を予言した書物は何か。
+栄西|えいさい|宋に渡って禅を学び、日本に臨済宗を伝えた僧は誰か。（「ようさい」とも読む）
+興禅護国論|こうぜんごこくろん|栄西が、禅宗に対する旧仏教側の非難にこたえて著した書物は何か。
+道元|どうげん|宋に渡って禅を学び、越前に永平寺を開いた曹洞宗の開祖は誰か。
+只管打坐|しかんたざ|ひたすら坐禅に徹することで悟りを得ようとする、曹洞宗の教えを何というか。
+正法眼蔵|しょうぼうげんぞう|道元が著した、曹洞宗の根本となる教えを説いた書物は何か。
+貞慶|じょうけい|笠置寺にこもり、戒律を重んじて南都仏教の復興につとめた法相宗の僧は誰か。|解脱
+明恵|みょうえ|『摧邪輪』で法然を批判し、京都の高山寺を再興した華厳宗の僧は誰か。|高弁
+忍性|にんしょう|奈良に病人の救済施設である北山十八間戸を設けた律宗の僧は誰か。|良観
+伊勢神道|いせしんとう|度会家行が大成した、神を主、仏を従とする神本仏迹説の立場をとる神道を何というか。|度会神道
+新古今和歌集|しんこきんわかしゅう|後鳥羽上皇の命により、藤原定家・藤原家隆らが撰者となった勅撰和歌集は何か。
+金槐和歌集|きんかいわかしゅう|万葉調の歌をよんだ、3代将軍源実朝の歌集は何か。
+山家集|さんかしゅう|武士の身分を捨てて出家し、諸国を旅した西行の歌集は何か。
+方丈記|ほうじょうき|人の世の無常を記した、鴨長明の随筆は何か。
+徒然草|つれづれぐさ|鎌倉末期に兼好法師が著した随筆は何か。
+平家物語|へいけものがたり|平氏の興亡を主題とした、軍記物語の代表作は何か。
+琵琶法師|びわほうし|『平家物語』を平曲として語り、文字を読めない人々にも広めた人々を何というか。
+愚管抄|ぐかんしょう|慈円が「道理」によって歴史を解釈した歴史書は何か。
+吾妻鏡|あずまかがみ|鎌倉幕府の歴史を日記の体裁で編年体に記した歴史書は何か。|東鑑
+金沢文庫|かねさわぶんこ|北条実時が武蔵国六浦に設け、和漢の書物を集めた施設は何か。
+有職故実|ゆうそくこじつ|朝廷の儀式・先例を研究する学問を何というか。
+重源|ちょうげん|源平の争乱で焼けた東大寺の再建に、大勧進職として活躍した僧は誰か。|俊乗房重源
+大仏様|だいぶつよう|東大寺南大門に代表される、豪放で力強い建築様式を何というか。|天竺様
+禅宗様|ぜんしゅうよう|円覚寺舎利殿に代表される、細かい部材を組み合わせた整然とした美しさをもつ建築様式を何というか。|唐様
+運慶|うんけい|快慶らとともに東大寺南大門の金剛力士像をつくり、興福寺の無著・世親像でも知られる仏師は誰か。
+似絵|にせえ|藤原隆信・信実父子が名手とされる、写実的な肖像画を何というか。
+頂相|ちんぞう|禅宗の僧侶が、弟子に一人前の証として与えた師僧の肖像画を何というか。
+`],
+['建武の新政と南北朝の動乱','幕府滅亡から南北朝の合体へ',`
+持明院統|じみょういんとう|鎌倉後期に分裂した皇統のうち、後深草上皇の流れを何というか。
+大覚寺統|だいかくじとう|鎌倉後期に分裂した皇統のうち、亀山天皇の流れを何というか。
+両統迭立|りょうとうてつりつ|二つの皇統が交代で皇位につく方式を何というか。
+後醍醐天皇|ごだいごてんのう|討幕を進め、幕府滅亡後に建武の新政を行った天皇は誰か。
+北条高時|ほうじょうたかとき|内管領の長崎高資に実権を握られていた、幕府滅亡時の得宗は誰か。
+正中の変|しょうちゅうのへん|1324年、後醍醐天皇の討幕計画が発覚して失敗した事件を何というか。
+元弘の変|げんこうのへん|1331年、後醍醐天皇の再度の討幕計画が失敗し、翌年天皇が隠岐に流された事件を何というか。
+光厳天皇|こうごんてんのう|元弘の変ののち、鎌倉幕府が立てた持明院統の天皇は誰か。
+楠木正成|くすのきまさしげ|河内で挙兵して幕府軍に抵抗し、のちに湊川の戦いで敗死した武将は誰か。
+護良親王|もりよししんのう|後醍醐天皇の皇子で、畿内で反幕府勢力を結集して戦った人物は誰か。（「もりなが」とも読む）
+足利尊氏|あしかがたかうじ|幕府軍の指揮官から転じて六波羅探題を攻め落とし、のちに室町幕府を開いた人物は誰か。|足利高氏
+新田義貞|にったよしさだ|1333年に鎌倉を攻め、北条氏を滅ぼした上野の武将は誰か。
+綸旨|りんじ|建武の新政で、土地の権利の確認に必要とされた天皇の命令文書を何というか。
+記録所|きろくしょ|建武政権で重要政務を担った中央の最高機関を何というか。
+雑訴決断所|ざっそけつだんしょ|建武政権で、所領関係の裁判を担当した機関を何というか。
+武者所|むしゃどころ|建武政権で、京都の警備にあたった機関を何というか。
+陸奥将軍府|むつしょうぐんふ|建武政権が義良親王を派遣し、多賀城跡の近くに置いた東北支配の機関を何というか。
+鎌倉将軍府|かまくらしょうぐんふ|建武政権が成良親王と足利直義を派遣して置いた、関東支配の機関を何というか。
+二条河原落書|にじょうがわららくしょ|「此比都ニハヤル物」で始まり、建武の新政の混乱を風刺した文を何というか。|二条河原の落書
+中先代の乱|なかせんだいのらん|1335年、北条時行が鎌倉幕府の再興をめざしておこした反乱を何というか。
+建武式目|けんむしきもく|1336年、足利尊氏が当面の政治方針を示した17カ条の文書を何というか。
+光明天皇|こうみょうてんのう|京都を制圧した足利尊氏が立てた、持明院統（北朝）の天皇は誰か。
+吉野|よしの|後醍醐天皇が京都を逃れて南朝を開いた、大和国の地はどこか。
+北畠親房|きたばたけちかふさ|常陸の小田城などを拠点に、南朝の勢力回復につとめた公家は誰か。
+神皇正統記|じんのうしょうとうき|北畠親房が、南朝の皇位継承の正しさを主張した歴史書は何か。
+足利直義|あしかがただよし|足利尊氏の弟で、幕府の裁判・行政を担当し、のちに兄と対立した人物は誰か。
+高師直|こうのもろなお|足利尊氏の執事で、急進的な武士の支持を受けて直義派と対立した人物は誰か。
+観応の擾乱|かんのうのじょうらん|1350年から52年にかけて激化した、尊氏派と直義派の武力対決を何というか。
+足利義満|あしかがよしみつ|1392年、南北朝の合体を実現した将軍は誰か。
+後亀山天皇|ごかめやまてんのう|南北朝の合体の際、北朝の後小松天皇に神器を渡して譲位した南朝の天皇は誰か。
+惣領制|そうりょうせい|分割相続から単独相続への変化によって解体が進んだ、鎌倉時代以来の武士の一族結合の仕組みを何というか。
+太平記|たいへいき|南北朝の動乱を描いた軍記物語は何か。
+梅松論|ばいしょうろん|足利尊氏の側（武家側）から、幕府成立の過程を描いた歴史書は何か。
+`],
+['室町幕府の仕組み','将軍権力と守護大名',`
+花の御所|はなのごしょ|足利義満が京都の室町に造営した邸宅で、幕府の名の由来となったものを何というか。|室町殿,室町第
+管領|かんれい|将軍を補佐し、侍所や政所などを統轄した室町幕府の役職を何というか。
+三管領|さんかんれい|管領に交代で任命された、細川・斯波・畠山の3氏を何というか。
+侍所|さむらいどころ|京都の警備や刑事裁判を担当した室町幕府の機関を何というか。
+所司|しょし|室町幕府の侍所の長官を何というか。
+四職|ししき|侍所の長官に任命された、赤松・一色・山名・京極の4氏を何というか。
+政所|まんどころ|室町幕府で、将軍家の家政や財政を担当した機関を何というか。
+奉公衆|ほうこうしゅう|将軍の直轄軍で、平時は御所の警護や御料所の管理にあたった人々を何というか。
+御料所|ごりょうしょ|室町幕府の直轄領を何というか。
+鎌倉府|かまくらふ|室町幕府が東国の支配のために置いた機関を何というか。
+鎌倉公方|かまくらくぼう|足利尊氏の子の基氏に始まり、子孫が世襲した鎌倉府の長官を何というか。|関東公方
+関東管領|かんとうかんれい|鎌倉府の長官を補佐し、上杉氏が世襲した役職を何というか。
+九州探題|きゅうしゅうたんだい|室町幕府が九州の統轄のために置いた機関を何というか。|鎮西管領
+今川了俊|いまがわりょうしゅん|足利義満の時代に九州へ派遣され、南朝勢力を制圧した武将は誰か。|今川貞世
+守護大名|しゅごだいみょう|任国の荘園や武士への支配を強め、一国全体を支配するようになった守護を何というか。
+刈田狼藉|かりたろうぜき|田地をめぐる争いで稲を一方的に刈り取る実力行使で、守護に取締りの権限が与えられたものは何か。
+使節遵行|しせつじゅんぎょう|幕府の裁判の判決を強制執行する、守護に与えられた権限を何というか。
+半済令|はんぜいれい|軍費調達のため、守護が一国内の荘園・公領の年貢の半分を徴発することを認めた法令を何というか。
+観応|かんのう|1352年に近江・美濃・尾張3国に1年限りで出された最初の半済令は、当時の元号から何の半済令とよばれるか。
+守護請|しゅごうけ|荘園や公領の領主が、年貢の徴収を守護に請け負わせることを何というか。
+守護代|しゅごだい|在京することの多い守護にかわって、領国を統治した者を何というか。
+国人|こくじん|地頭などの領主で、地方に土着して力をもった武士を何というか。|国衆
+国人一揆|こくじんいっき|地方の武士たちが、自主的に相互の紛争を解決し、力をつけた農民を支配するために結んだ地域的な結合を何というか。
+土岐康行の乱|ときやすゆきのらん|1390年、足利義満が美濃・尾張・伊勢の守護を兼ねた一族を討伐した事件を何というか。|美濃の乱
+明徳の乱|めいとくのらん|1391年、足利義満が「六分一衆」とよばれた一族の山名氏清らを滅ぼした戦いを何というか。
+応永の乱|おうえいのらん|1399年、足利義満が大内義弘を堺で敗死させた戦いを何というか。
+土倉役|どそうやく|室町幕府が、京都で高利貸を営む土倉に課した税を何というか。|倉役
+酒屋役|さかややく|室町幕府が、京都の酒造業者に課した税を何というか。
+関銭|せきせん|室町幕府などが、交通の要所に設けた関所で徴収した通行税を何というか。
+津料|つりょう|港などで徴収された、船や積荷に対する通行税・入港税を何というか。
+段銭|たんせん|田地の面積に応じて臨時に課された税を何というか。
+棟別銭|むねべつせん|家屋の棟数に応じて臨時に課された税を何というか。（「むなべちせん」とも読む）
+足利義持|あしかがよしもち|足利義満の子で、比較的安定した政治を行った4代将軍は誰か。
+`],
+['日明貿易と倭寇','東アジアとの外交・交易',`
+倭寇|わこう|朝鮮半島や中国大陸の沿岸を襲った、日本人などを中心とする海賊集団を何というか。
+建長寺船|けんちょうじせん|1325年、鎌倉幕府が寺院の修造費用を得るために元へ派遣した貿易船を何というか。
+天龍寺船|てんりゅうじせん|1342年、足利尊氏・直義が、後醍醐天皇の冥福を祈る寺の造営費用を得るため元へ派遣した船を何というか。|天竜寺船
+夢窓疎石|むそうそせき|足利尊氏・直義に、後醍醐天皇の冥福を祈る寺の建立を勧めた臨済宗の僧は誰か。
+朱元璋|しゅげんしょう|1368年に漢民族の王朝である明を建国した人物は誰か。|洪武帝,太祖洪武帝
+海禁政策|かいきんせいさく|明が、中国人の海外渡航や民間の貿易を禁止した政策を何というか。|海禁
+祖阿|そあ|1401年、足利義満が明へ正使として派遣した僧は誰か。
+肥富|こいつみ|1401年、足利義満が明へ副使として派遣した博多商人は誰か。（「こいとみ」とも読む）
+日本国王|にほんこくおう|足利義満が、明の皇帝への返書で「臣源」の前に記した称号は何か。
+朝貢貿易|ちょうこうぼうえき|臣下が皇帝に貢物を差し出し、返礼の品を受け取る形式の貿易を何というか。
+勘合|かんごう|日明貿易で、正式な貿易船の証明として明から交付された証票を何というか。
+寧波|ニンポー|日明貿易で、日本船の証票の査証が行われた中国の港はどこか。|ニンポー
+足利義持|あしかがよしもち|朝貢形式を嫌い、日明貿易を中断した4代将軍は誰か。
+足利義教|あしかがよしのり|中断していた日明貿易を再開した6代将軍は誰か。
+永楽通宝|えいらくつうほう|明から大量に輸入され、日本国内で広く流通した代表的な明銭は何か。
+唐物|からもの|中国から輸入された織物・陶磁器・書画などの高級品を、日本で何とよんで珍重したか。
+細川氏|ほそかわし|応仁の乱後、堺商人と結んで日明貿易の主導権を争った守護大名は何氏か。
+大内氏|おおうちし|博多商人と結び、のちに日明貿易を独占した守護大名は何氏か。
+寧波の乱|ニンポーのらん|1523年、日明貿易の主導権をめぐり、細川氏と大内氏の使者が中国の港町で衝突した事件を何というか。|ニンポーの乱
+後期倭寇|こうきわこう|16世紀に活動し、中国人などの密貿易者が多数を占めた海賊集団を何というか。
+李成桂|りせいけい|倭寇を撃退して名声を上げ、1392年に高麗を倒して朝鮮を建国した武将は誰か。
+宗氏|そうし|日朝貿易の統制を担った対馬の守護は何氏か。
+応永の外寇|おうえいのがいこう|1419年、朝鮮軍が倭寇の本拠地とみなした対馬を襲撃した事件を何というか。
+三浦|さんぽ|日朝貿易のために開かれた富山浦（釜山）・乃而浦（薺浦）・塩浦（蔚山）の3港を何というか。
+倭館|わかん|日朝貿易の港などに置かれ、日本の使節の接待や貿易が行われた施設を何というか。
+木綿|もめん|朝鮮からの代表的な輸入品で、日本の衣料に大きな影響を与えた織物は何か。
+大蔵経|だいぞうきょう|朝鮮から輸入された、仏教の経典を集大成したものを何というか。|一切経
+三浦の乱|さんぽのらん|1510年、朝鮮の貿易港に住む日本人が、特権の縮小に反発しておこした暴動を何というか。
+海賊取締令|かいぞくとりしまりれい|1588年に豊臣秀吉が出し、倭寇などの活動が収まるきっかけとなった法令は何か。|海賊停止令
+`],
+['琉球・蝦夷ヶ島','南北の世界とその交易',`
+グスク|ぐすく|琉球の各地に、按司が拠点として築いた城を何というか。
+按司|あじ|12世紀ころから琉球各地に現れた、グスクを拠点とする豪族を何というか。
+三山|さんざん|14世紀の琉球に並び立った、北山・中山・南山の三つの勢力をまとめて何というか。
+尚巴志|しょうはし|1429年に三山を統一し、琉球王国をつくった中山王は誰か。
+首里|しゅり|琉球王国の王城が置かれた都はどこか。
+那覇|なは|琉球王国の王都の外港で、国際港として栄えた港はどこか。
+中継貿易|なかつぎぼうえき|琉球王国が行った、輸入した品物を別の国へ輸出して利益を得る貿易を何というか。
+おもろさうし|おもろそうし|16世紀から17世紀に編集された、琉球の古代歌謡集は何か。|おもろそうし
+万国津梁の鐘|ばんこくしんりょうのかね|首里城正殿にかけられ、琉球が諸国の架け橋として栄えたことを銘文に刻む鐘を何というか。
+貝塚文化|かいづかぶんか|本土の弥生時代以降も南西諸島で続いた、漁労・採集を中心とする食料採取の文化を何というか。|貝塚後期文化,南島文化
+蝦夷ヶ島|えぞがしま|中世の日本で、現在の北海道は何とよばれていたか。|蝦夷ケ島,蝦夷が島,蝦夷島
+擦文文化|さつもんぶんか|7世紀ころから北海道に広がった、木のへらでこすった文様の土器をもつ文化を何というか。
+アイヌ|あいぬ|北海道などに古くから住み、漁労・狩猟や交易で暮らした先住民族を何というか。|アイヌ民族,アイヌの人々
+十三湊|とさみなと|日本海交易の拠点として栄えた、津軽半島の港はどこか。
+安藤氏|あんどうし|津軽を拠点に、北方との交易で栄えた豪族は何氏か。|安東氏
+昆布|こんぶ|北海の産物として日本海を通じて畿内に運ばれた、代表的な海藻は何か。
+和人|わじん|本州から北海道南部に進出した人々を、アイヌに対して何というか。|シャモ
+道南十二館|どうなんじゅうにたて|和人が渡島半島南部の海岸に築いた、館の総称を何というか。
+志苔館|しのりだて|函館市にある和人の館の一つで、付近から約37万枚の中国銭が出土したことで知られるものは何か。|志海苔館
+コシャマイン|こしゃまいん|1457年、和人の圧迫に対して蜂起したアイヌの大首長は誰か。
+蠣崎氏|かきざきし|1457年のアイヌの蜂起を制圧し、道南地域の和人の支配者に成長した一族は何氏か。
+松前氏|まつまえし|蠣崎氏は、江戸時代には何氏と名乗る大名になったか。
+`],
+['惣村と土一揆','村の自治と民衆の抵抗',`
+惣村|そうそん|鎌倉後期から、近畿地方やその周辺に生まれた、農民たちの自治的な村を何というか。|惣
+寄合|よりあい|自治的な村で、村民が物事を決めるために開いた会議を何というか。|寄り合い
+おとな|おとな|沙汰人などとともに、村の指導者となった有力者を何というか。（漢字では「長」「乙名」と書く）|長,乙名
+惣百姓|そうびゃくしょう|自治的な村を構成した村民を何というか。
+宮座|みやざ|村の神社の祭礼を行う、村民の祭祀組織を何というか。
+惣掟|そうおきて|村民が自ら定め、守るべきとした規約を何というか。|村法,村掟
+地下検断|じげけんだん|村民が自分たちで警察権・裁判権を行使することを何というか。|自検断
+入会地|いりあいち|村が共同で利用した、山や野原などの土地を何というか。
+地下請|じげうけ|領主へ納める年貢を、村が一括して請け負う仕組みを何というか。|村請,百姓請
+地侍|じざむらい|守護などと主従関係を結んで、侍の身分を得た有力農民を何というか。
+一味同心|いちみどうしん|一揆を結んで、心を一つにして団結した状態を何というか。
+愁訴|しゅうそ|農民が、不法な代官の罷免や年貢の減免などを求めて領主に嘆願することを何というか。
+強訴|ごうそ|農民が大勢で領主のもとに押しかけ、要求を訴える行動を何というか。
+逃散|ちょうさん|農民が要求を通すため、耕作を放棄して他領や山林へ逃げ込む行動を何というか。
+土一揆|つちいっき|農民らが団結し、徳政などを求めて蜂起したものを何というか。（「どいっき」とも読む）
+徳政令|とくせいれい|土地の返還や、債務の破棄を命じる法令を何というか。
+正長の徳政一揆|しょうちょうのとくせいいっき|1428年、近江の馬借の蜂起をきっかけに、京都の土倉・酒屋などが襲われた一揆を何というか。|正長の土一揆
+馬借|ばしゃく|馬を使って荷物を運び、しばしば一揆の先頭に立った運送業者を何というか。
+柳生|やぎゅう|「正長元年ヨリサキ者…」という徳政の成果を刻んだ碑文が残る、奈良市の地名はどこか。
+私徳政|しとくせい|幕府の法令によらず、実力で借金の帳消しや土地の取り戻しを行うことを何というか。
+播磨の土一揆|はりまのつちいっき|1429年、守護赤松氏の家臣の国外追放を求めておこった一揆を何というか。
+嘉吉の変|かきつのへん|1441年、6代将軍足利義教が暗殺された事件を何というか。|嘉吉の乱
+赤松満祐|あかまつみつすけ|1441年に将軍足利義教を自邸に招いて殺害した、播磨の守護は誰か。
+嘉吉の徳政一揆|かきつのとくせいいっき|1441年、「代始めの徳政」を求めて数万人が京都を占拠し、幕府に徳政令を出させた一揆を何というか。|嘉吉の土一揆
+分一銭|ぶいちせん|室町幕府が徳政令の適用などの際に納めさせた、債権・債務額の10分の1または5分の1の手数料を何というか。
+土倉|どそう|質物を保管する蔵を建てて高利貸を営み、徳政を求める一揆の標的となった業者を何というか。
+`],
+['応仁の乱','幕府の動揺と下剋上',`
+足利持氏|あしかがもちうじ|将軍足利義教と対立し、永享の乱で滅ぼされた鎌倉公方は誰か。
+永享の乱|えいきょうのらん|1438年、将軍足利義教が関東管領上杉憲実を支援し、鎌倉公方を討伐した戦いを何というか。
+享徳の乱|きょうとくのらん|鎌倉公方足利成氏が関東管領上杉憲忠を謀殺したことに始まり、関東の戦国時代の発端となった戦乱を何というか。
+古河公方|こがくぼう|足利成氏に始まり、下総を拠点とした、分裂後の鎌倉公方の一方を何というか。
+堀越公方|ほりごえくぼう|足利義政の兄弟の政知に始まり、伊豆を拠点とした、分裂後の鎌倉公方の一方を何というか。
+足利義政|あしかがよしまさ|応仁の乱がおこったときの、室町幕府8代将軍は誰か。
+日野富子|ひのとみこ|8代将軍の妻で、子を将軍の後継にしようとした人物は誰か。
+足利義視|あしかがよしみ|8代将軍の弟で、いったん後継者とされた人物は誰か。
+足利義尚|あしかがよしひさ|8代将軍の子で、応仁の乱中に9代将軍となった人物は誰か。
+畠山氏|はたけやまし|政長と義就が家督を争い、応仁の乱の一因となった管領家は何氏か。
+斯波氏|しばし|義敏と義廉が家督を争い、応仁の乱の一因となった管領家は何氏か。
+細川勝元|ほそかわかつもと|応仁の乱で東軍を率いた人物は誰か。
+山名持豊|やまなもちとよ|応仁の乱で西軍を率いた人物は誰か。|山名宗全
+1467年|せんよんひゃくろくじゅうななねん|応仁の乱が始まったのは西暦何年か。
+足軽|あしがる|応仁の乱で活躍した、機動力に富む軽装の雑兵を何というか。
+樵談治要|しょうだんちよう|一条兼良が9代将軍に示した政治意見書で、足軽を「超過したる悪党」と非難したものは何か。
+下剋上|げこくじょう|下の者の力が上の者の勢力をしのいでいく、この時代の風潮を何というか。|下克上
+国一揆|くにいっき|国人らが中心となり、一国規模で地域を自治的に支配した一揆を何というか。
+山城の国一揆|やましろのくにいっき|1485年、両畠山軍を国外に退去させ、8年間にわたる自治を実現した一揆を何というか。|山城国一揆
+平等院|びょうどういん|両畠山軍を退去させた南山城の国人らが、「掟法」を定めた宇治の寺院はどこか。
+蓮如|れんにょ|応仁の乱のころ、本願寺の勢力を広げた8世の僧は誰か。
+御文|おふみ|本願寺8世が布教のために用いた、平易な文章の手紙を何というか。|御文章
+講|こう|浄土真宗の門徒が村ごとにつくった、信仰の組織を何というか。
+加賀の一向一揆|かがのいっこういっき|1488年、本願寺の門徒が国人と結んで守護を倒し、約1世紀にわたり一国を支配した一揆を何というか。|加賀一向一揆
+富樫政親|とがしまさちか|1488年に一向一揆に攻められて滅んだ、加賀の守護は誰か。
+明応の政変|めいおうのせいへん|1493年、管領細川政元が将軍を廃し、幕府の実権を握った事件を何というか。
+西陣|にしじん|応仁の乱で山名方の陣が置かれたことに由来し、のちに高級織物の産地となった京都の地名は何か。
+`]];
+const C=[];RAW.forEach(([u,,t],ui)=>t.trim().split('\n').forEach(l=>{const [a,y,q,x]=l.split('|');C.push({id:ui+':'+a,u:ui,a,y,q,x:x?x.split(','):[]})}));
+const by=Object.fromEntries(C.map(c=>[c.id,c])),$=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,m=>'&#'+m.charCodeAt()+';');
+const KEY='nihonshi-note-v1';let D={c:{},d:{},o:{}};
+const valid=o=>o&&typeof o=='object'&&o.c&&o.d&&typeof o.c=='object'&&typeof o.d=='object';
+try{const o=JSON.parse(localStorage.getItem(KEY));if(valid(o))D={o:{},...o}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,0)+'-'+String(d.getDate()).padStart(2,0)};
+const st=id=>D.c[id]||{},upd=(id,o)=>{D.c[id]={...st(id),...o};save()};
+const solid=c=>(st(c.id).s|0)>=2&&!st(c.id).slow;
+const status=c=>{const s=st(c.id);return !s.n?'未学習':s.weak?'苦手':s.slow?'瞬発力不足':solid(c)?'定着':'学習中'};
+const GAP=[1,2,4,8,16,30];
+function grade(id,ok,slow){const s=st(id),k=ok?(s.s|0)+1:0;upd(id,{n:(s.n|0)+1,g:(s.g|0)+(ok?1:0),s:k,weak:!ok,due:ok?day(GAP[Math.min(k-1,5)]):day(),...(slow===undefined?{}:{slow})});D.d[day()]=(D.d[day()]|0)+1;save()}
+const norm=s=>s.normalize('NFKC').replace(/[\s『』「」・、。]/g,'').replace(/ケ/g,'ヶ').replace(/^(\d+)年$/,'$1');
+const right=(c,v)=>[c.a,...c.x].some(a=>norm(a)===norm(v));
+const POOL={due:['未学習・復習時期',c=>!st(c.id).n||st(c.id).due<=day()],all:['すべて',()=>true],new:['未学習だけ',c=>!st(c.id).n],weak:['苦手',c=>st(c.id).weak],fav:['お気に入り',c=>st(c.id).f],slow:['瞬発力不足',c=>st(c.id).slow]};
+const pool=(u,p)=>C.filter(c=>(u===''||c.u==u)&&POOL[p][1](c));
+const mix=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let S=null,tick=0,shownAt=0;
+const opts=(o,v)=>o.map(([k,t])=>`<option value="${k}"${String(k)===String(v)?' selected':''}>${t}</option>`).join('');
+const unitOpts=v=>opts([['','すべての単元'],...RAW.map((r,i)=>[i,r[0]])],v);
+const star=id=>`<button data-fav="${esc(id)}" aria-pressed="${!!st(id).f}">${st(id).f?'★ お気に入り':'☆ お気に入り'}</button>`;
+function start(kind,o){let a=pool(o.u,o.p);if(o.r)mix(a);if(o.n)a=a.slice(0,+o.n);if(!a.length)return;S={kind,o,q:a.map(c=>c.id),i:0,open:false,log:[],total:a.length,first:{}};if(o.mode==='mock')S.end=Date.now()+a.length*21000;const h='#'+kind;if(location.hash===h)render();else location.hash=h}
+function setup(kind){const t=kind==='test',o={u:'',p:t?'all':'due',n:t?'20':'10',dir:'q',mode:'one',r:true,sp:false,...D.o[kind]};
+app.innerHTML=`<h1>${t?'記述テスト':'カード学習'}</h1><p class="sub">${t?'用語を入力して答えます。「足利高氏／足利尊氏」のような別表記も正解になります。':'めくって答え合わせ。間違えたカードは少し後にもう一度出ます。'}</p>
+<div class="form"><label>単元<select id="s-u">${unitOpts(o.u)}</select></label><label>出題するカード<select id="s-p">${opts(Object.entries(POOL).map(([k,v])=>[k,v[0]]),o.p)}</select></label><label>問題数<select id="s-n">${opts([['10','10問'],['20','20問'],['','全問']],o.n)}</select></label>
+${t?`<label>形式<select id="s-mode">${opts([['one','練習（1問ずつ採点）'],['mock','模擬テスト（最後に採点・1問21秒）']],o.mode)}</select></label>`:`<label>カードの向き<select id="s-dir">${opts([['q','問題 → 用語'],['a','用語 → 説明']],o.dir)}</select></label>`}</div>
+<div class="row" style="gap:20px"><label class="chk"><input type="checkbox" id="s-r"${o.r?' checked':''}>順番をまぜる</label>${t?'':`<label class="chk"><input type="checkbox" id="s-sp"${o.sp?' checked':''}>瞬発力チェック（2秒）</label>`}</div>
+<p id="cnt" style="margin:14px 0"></p><button class="main wide" id="begin">はじめる</button>`;
+const read=()=>{for(const k of['u','p','n','mode','dir'])if($('#s-'+k))o[k]=$('#s-'+k).value;for(const k of['r','sp'])if($('#s-'+k))o[k]=$('#s-'+k).checked;const n=pool(o.u,o.p).length;$('#cnt').textContent=n?`対象は${n}問です。`:'この条件のカードはありません。出題するカードを変えてください。';$('#begin').disabled=!n;D.o[kind]={...o};save()};
+app.querySelectorAll('select,input').forEach(e=>e.onchange=read);read();$('#begin').onclick=()=>start(kind,o)}
+const top_=()=>`<div class="row" style="justify-content:space-between"><b>${S.i+1} / ${S.q.length}</b><span id="clock" class="sub"></span><button data-act="quit">やめる</button></div>`;
+function study(){if(S.i>=S.q.length)return done();const c=by[S.q[S.i]],f=S.o.dir==='a',A=`<div><div class="a">${c.a}</div><div class="sub">${c.y}</div></div>`,Q=`<p class="q">${c.q}</p>`,F=f?`<div class="a">${c.a}</div>`:Q;
+app.innerHTML=top_()+`<div class="card" id="card"><span class="sub">${RAW[c.u][0]}</span>${F}${S.open?`<div class="ans">${f?`<p class="sub">${c.y}</p>`+Q:A}</div>`:''}</div>`+(S.open?`${S.slow?'<p class="ng" style="margin-bottom:10px">2秒を超えました（瞬発力不足に入ります）</p>':''}<div class="two"><button data-act="ng">もう一度</button><button class="main" data-act="ok">わかった</button></div><div class="row" style="margin-top:12px">${star(c.id)}<span class="sub">右スワイプで「わかった」、左で「もう一度」</span></div>`:`<button class="main wide" data-act="open">答えを見る</button>`);
+if(!S.open)shownAt=performance.now();else{const k=$('#card');let x,y;k.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};k.ontouchend=e=>{const d=e.changedTouches[0].clientX-x,v=e.changedTouches[0].clientY-y;if(Math.abs(d)>70&&Math.abs(d)>2*Math.abs(v))mark(d>0)}}}
+function openCard(){S.slow=S.o.sp&&performance.now()-shownAt>=2000;S.open=true;render()}
+function mark(ok){const id=S.q[S.i];grade(id,ok,S.o.sp?S.slow:undefined);if(!(id in S.first)){S.first[id]=ok;S.log.push({id,ok})}if(!ok)S.q.splice(Math.min(S.i+4,S.q.length),0,id);S.i++;S.open=false;S.slow=false;render()}
+function test(){if(S.i>=S.q.length)return done();const c=by[S.q[S.i]],m=S.o.mode==='mock',r=S.open&&S.log[S.log.length-1];
+app.innerHTML=top_()+`<div class="card" style="min-height:190px"><span class="sub">${RAW[c.u][0]}</span><p class="q">${c.q}</p>${r?`<div class="ans"><p class="${r.ok?'ok':'ng'}">${r.ok?'正解':r.v?'不正解：'+esc(r.v):'未回答'}</p><div class="a">${c.a}</div><p class="sub">${c.y}${c.x.length?'　別表記：'+c.x.join('、'):''}</p>${!r.ok&&norm(r.v)===norm(c.y)?'<p>読みは合っています。漢字で書けるようにしましょう。</p>':''}</div>`:''}</div>`+(r?`<button class="main wide" data-act="next">次へ</button><div class="row" style="margin-top:12px">${star(c.id)}${!r.ok&&r.v?'<button data-act="fix">正解にする</button>':''}</div>`:`<form id="f"><label for="ans" class="sub">答え</label><input id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"><button class="main wide" style="margin-top:12px">${m?'次へ':'答え合わせ'}</button></form>`);
+if(r)$('[data-act=next]').focus();else{$('#ans').focus({preventScroll:true});$('#f').onsubmit=e=>{e.preventDefault();const v=$('#ans').value.trim();S.log.push({id:c.id,v,ok:right(c,v)});if(m){S.i++;if(S.i>=S.q.length)finish()}else S.open=true;render()}}}
+function finish(){S.log.forEach(l=>grade(l.id,l.ok));S.i=S.q.length}
+function next(){const l=S.log[S.log.length-1];grade(l.id,l.ok);S.open=false;S.i++;render()}
+function done(){clearInterval(tick);const n=S.log.length,g=S.log.filter(l=>l.ok).length,bad=S.log.filter(l=>!l.ok);
+app.innerHTML=`<h1>おつかれさまでした</h1><p style="margin:14px 0"><span class="a">${g} / ${n}問</span><br>${S.kind==='study'?'1回目で「わかった」カード':'正解'}${S.late?'（時間切れ。未回答は不正解です）':''}</p><div class="row">${bad.length?'<button class="main" data-act="retry">間違えた'+bad.length+'問をもう一度</button>':''}<button data-act="quit">終わる</button></div>
+${bad.length?`<section><h2>見直す用語</h2>${bad.map(l=>{const c=by[l.id];return `<div class="res"><b>${c.a}</b> <span class="sub">${c.y}</span><p>${c.q}</p>${l.v?`<p class="ng">あなたの答え：${esc(l.v)}</p>`:''}</div>`}).join('')}</section>`:''}`}
+function home(){const g=C.filter(solid).length;let k=0;for(let i=D.d[day()]?0:1;D.d[day(-i)];i++)k++;
+app.innerHTML=`<div class="stats"><div><b>${D.d[day()]|0}</b><span class="sub">今日の回答</span></div><div><b>${g}</b><span class="sub">定着／${C.length}語</span></div><div><b>${k}</b><span class="sub">連続学習の日数</span></div></div><h2>単元から選ぶ</h2><ol class="units">${RAW.map((r,i)=>{const a=C.filter(c=>c.u===i),s=a.filter(solid).length;return `<li><button data-unit="${i}"><strong>${r[0]}</strong><span>${a.length}問</span><span class="sub">${r[1]}</span><span class="sub">定着 ${s}</span><span class="bar"><i style="width:${s/a.length*100}%"></i></span></button></li>`}).join('')}</ol>`}
+let W={q:'',u:'',p:'all'};
+function words(){app.innerHTML=`<h1>単語一覧</h1><div class="form"><label>検索<input id="w-q" type="search" placeholder="用語・読み・問題文" value="${esc(W.q)}"></label><label>単元<select id="w-u">${unitOpts(W.u)}</select></label><label>しぼり込み<select id="w-p">${opts(Object.entries(POOL).filter(([k])=>k!=='due').map(([k,v])=>[k,v[0]]),W.p)}</select></label></div><p class="sub" id="w-n"></p><div id="w-l"></div>`;
+const f=()=>{W={q:$('#w-q').value,u:$('#w-u').value,p:$('#w-p').value};const a=pool(W.u,W.p).filter(c=>(c.a+c.y+c.q+c.x).includes(W.q.trim()));$('#w-n').textContent=a.length+'語。タップすると説明が開きます。';$('#w-l').innerHTML=a.map(c=>`<details><summary>${c.a}<span>${st(c.id).f?'★ ':''}${status(c)}</span></summary><div><p class="sub">${c.y}　${RAW[c.u][0]}${c.x.length?'　別表記：'+c.x.join('、'):''}</p><p style="margin:6px 0 10px">${c.q}</p>${star(c.id)}</div></details>`).join('')};
+$('#w-q').oninput=f;$('#w-u').onchange=f;$('#w-p').onchange=f;f()}
+function record(){const v=[...Array(14)].map((_,i)=>{const k=day(i-13);return[+k.slice(8),D.d[k]|0]}),m=Math.max(1,...v.map(x=>x[1])),t=Object.values(D.c).reduce((s,c)=>[s[0]+(c.n|0),s[1]+(c.g|0)],[0,0]);
+app.innerHTML=`<h1>学習記録</h1><div class="stats" style="margin-top:18px"><div><b>${t[0]}</b><span class="sub">これまでの回答</span></div><div><b>${t[0]?Math.round(t[1]/t[0]*100)+'%':'–'}</b><span class="sub">正答率</span></div><div><b>${C.filter(c=>st(c.id).weak).length}</b><span class="sub">苦手な用語</span></div></div><h2>この2週間の回答数</h2><div class="days">${v.map(([d,n])=>`<div>${n||''}<i style="height:${n/m*75}px"></i>${d}</div>`).join('')}</div>
+<section><h2>記録の引っこし</h2><p class="sub" style="margin:6px 0 10px">記録はこのブラウザの中だけに保存されます。機種変更の前に記録コードをコピーしておくと、別の端末に戻せます。</p><textarea id="code" rows="3" aria-label="記録コード" placeholder="戻すときは、ここに記録コードを貼り付け"></textarea><div class="row" style="margin-top:10px"><button id="cp">記録コードをコピー</button><button id="rs">貼り付けた記録に戻す</button></div><p id="msg" role="status" style="margin-top:8px"></p></section>
+<section><h2>記録を消す</h2><p class="sub" style="margin:6px 0 10px">回答・苦手・お気に入りがすべて消え、元に戻せません。</p><button id="del">すべての記録を消す</button></section>`;
+const msg=t=>$('#msg').textContent=t;
+$('#cp').onclick=async()=>{const s=JSON.stringify(D);$('#code').value=s;try{await navigator.clipboard.writeText(s);msg('コピーしました。')}catch(e){$('#code').select();msg('上の欄の文字を選んでコピーしてください。')}};
+$('#rs').onclick=()=>{try{const o=JSON.parse($('#code').value);if(!valid(o))throw 0;const c={},d={};for(const k in o.c)if(by[k]){const s=o.c[k];c[k]={n:s.n|0,g:s.g|0,s:s.s|0,weak:!!s.weak,slow:!!s.slow,f:!!s.f,due:/^\d{4}-\d\d-\d\d$/.test(s.due)?s.due:day()}}for(const k in o.d)if(/^\d{4}-\d\d-\d\d$/.test(k))d[k]=o.d[k]|0;D={c,d,o:{}};save();record();msg('記録を戻しました。')}catch(e){msg('記録コードを読み取れません。全体をコピーできているか確認してください。')}};
+$('#del').onclick=e=>{const b=e.currentTarget;if(!b.dataset.y){b.dataset.y=1;b.textContent='本当に消す（もう一度押す）';b.classList.add('ng')}else{D={c:{},d:{},o:{}};save();record()}}}
+function render(){clearInterval(tick);let h=location.hash.slice(1);const V={home,words,record,study:()=>S&&S.kind==='study'?study():setup('study'),test:()=>S&&S.kind==='test'?test():setup('test')};if(!V[h])h='home';$('#hero').hidden=h!=='home';document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));V[h]();
+if(h==='test'&&S&&S.kind==='test'&&S.end&&S.i<S.q.length){const t=()=>{const r=Math.ceil((S.end-Date.now())/1000);if(r<=0){S.late=true;for(let i=S.i;i<S.q.length;i++)S.log.push({id:S.q[i],v:'',ok:false});finish();render()}else $('#clock').textContent=`残り ${r/60|0}:${String(r%60).padStart(2,0)}`};tick=setInterval(t,500);t()}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.act;
+if(b.dataset.fav){const id=b.dataset.fav;upd(id,{f:!st(id).f});b.textContent=st(id).f?'★ お気に入り':'☆ お気に入り';b.setAttribute('aria-pressed',st(id).f)}
+else if(b.dataset.unit){D.o.study={...D.o.study,u:b.dataset.unit};save();S=null;location.hash='#study'}
+else if(a==='open')openCard();else if(a==='ok')mark(true);else if(a==='ng')mark(false);else if(a==='next')next();else if(a==='fix'){S.log[S.log.length-1].ok=true;render()}
+else if(a==='quit'){S=null;render();scrollTo(0,0)}
+else if(a==='retry'){const q=S.log.filter(l=>!l.ok).map(l=>l.id);S={kind:S.kind,o:{...S.o,mode:'one'},q,i:0,open:false,log:[],first:{}};render();scrollTo(0,0)}});
+document.addEventListener('keydown',e=>{if(!S||S.kind!=='study'||location.hash!=='#study'||e.target.closest('button,a,input,select')||S.i>=S.q.length)return;if(!S.open&&(e.key===' '||e.key==='Enter')){e.preventDefault();openCard()}else if(S.open&&(e.key==='1'||e.key==='ArrowLeft'))mark(false);else if(S.open&&(e.key==='2'||e.key==='ArrowRight'))mark(true)});
+$('#total').textContent=C.length;
+$('#go').onclick=()=>start('study',{u:'',p:pool('','due').length?'due':'all',n:'10',dir:'q',r:true});
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S}));
+const boot=d=>{if(d?.S?.q?.every(id=>by[id]))S=d.S;render()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script></body></html>
